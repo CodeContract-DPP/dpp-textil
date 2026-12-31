@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hoja de ruta DPP Textil - Code Contract</title>
+<meta name="description" content="Pasaporte digital de producto (DPP) del textil: qué se pide ya hoy, qué está aprobado para más adelante y qué es solo propuesta. Calendario con fuentes oficiales.">
+<meta name="author" content="Code Contract S.L.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://codecontract-dpp.github.io/dpp-textil/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://codecontract-dpp.github.io/dpp-textil/">
+<meta property="og:site_name" content="Code Contract - DPP Textil">
+<meta property="og:title" content="Hoja de ruta DPP Textil">
+<meta property="og:description" content="Qué se pide ya hoy, qué está aprobado y qué es solo propuesta en el pasaporte digital de las prendas de vestir.">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Hoja de ruta DPP Textil - Code Contract">
+<meta name="twitter:description" content="Qué se pide ya hoy, qué está aprobado y qué es solo propuesta en el pasaporte digital de las prendas de vestir.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox='0%200%20100%20100'%3E%3Ctext%20y='.9em'%20font-size='90'%3E%26%23x1F455%3B%3C%2Ftext%3E%3C%2Fsvg%3E">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --dark: #1a1a2e;
+    --green: #2e7d4f;
+    --green-light: #e8f5ee;
+    --blue: #2563eb;
+    --blue-light: #eff6ff;
+    --amber: #d97706;
+    --amber-light: #fffbeb;
+    --red: #dc2626;
+    --red-light: #fef2f2;
+    --purple: #7c3aed;
+    --purple-light: #f5f3ff;
+    --teal: #0d9488;
+    --teal-light: #f0fdfa;
+    --gray: #6b7280;
+    --border: #e5e7eb;
+    --bg: #f8fafc;
+    --cc-blue: #1f4e79;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: #1f2937;
+    line-height: 1.6;
+    font-size: 15px;
+  }
+
+  /* Header */
+  .header {
+    background: linear-gradient(135deg, #1a1a2e 0%, #1f4e79 100%);
+    color: white;
+    padding: 60px 20px 50px;
+    text-align: center;
+  }
+  .header h1 {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin-bottom: 12px;
+  }
+  .header .subtitle {
+    font-size: 16px;
+    opacity: 0.9;
+    max-width: 720px;
+    margin: 0 auto 18px;
+    font-weight: 400;
+  }
+  .reg-badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+  }
+
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* Doc status */
+  .doc-status {
+    background: white;
+    border: 1px solid var(--amber);
+    border-left: 4px solid var(--amber);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin: -25px auto 24px;
+    max-width: 1060px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    position: relative;
+    z-index: 5;
+  }
+  .doc-status .icon { font-size: 22px; }
+  .doc-status .text { flex: 1; font-size: 13px; }
+  .doc-status .text strong { display: block; color: var(--amber); margin-bottom: 2px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; }
+  .doc-status .stamp { font-family: monospace; font-size: 11px; color: var(--gray); white-space: nowrap; }
+
+  /* Deadline banner */
+  .deadline-banner {
+    background: linear-gradient(90deg, #1f4e79, #2e75b6);
+    color: white;
+    padding: 18px 24px;
+    border-radius: 14px;
+    margin-bottom: 32px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .deadline-banner .date {
+    font-size: 22px;
+    font-weight: 800;
+    white-space: nowrap;
+  }
+  .deadline-banner .label { font-size: 13px; opacity: 0.95; }
+  .deadline-banner .note { font-size: 11px; opacity: 0.8; margin-top: 4px; }
+
+  /* Section card */
+  .section {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+  .section h2 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--dark);
+  }
+  .section .lead {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 22px;
+    max-width: 70ch;
+  }
+
+  /* Hierarchy */
+  .hierarchy-levels {
+    display: flex;
+    align-items: stretch;
+    gap: 14px;
+  }
+  .h-level {
+    flex: 1;
+    border-radius: 12px;
+    padding: 18px 16px;
+    position: relative;
+  }
+  .h-level h3 {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+    font-weight: 700;
+  }
+  .h-level p { font-size: 13px; line-height: 1.5; }
+  .h-ley { background: #dbeafe; color: #1d4ed8; }
+  .h-guia { background: #d1fae5; color: #065f46; }
+  .h-solucion { background: #fef3c7; color: #92400e; }
+  .h-arrow {
+    position: absolute;
+    right: -11px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    color: var(--gray);
+    font-size: 18px;
+  }
+
+  /* Timeline */
+  .tl-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  .tl-table thead th {
+    background: var(--bg);
+    text-align: left;
+    padding: 10px 14px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    color: var(--gray);
+    border-bottom: 2px solid var(--border);
+  }
+  .tl-table td {
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+  }
+  .tl-date { font-family: monospace; font-weight: 600; white-space: nowrap; }
+  .tl-pill {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+  }
+  .pill-done { background: var(--green-light); color: var(--green); }
+  .pill-active { background: var(--amber-light); color: var(--amber); }
+  .pill-future { background: var(--purple-light); color: var(--purple); }
+  .pill-critical { background: var(--red-light); color: var(--red); }
+  .tl-table .estim { color: var(--gray); font-style: italic; font-size: 11px; }
+
+  /* CTA section */
+  .cta-section {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 28px;
+    margin-bottom: 24px;
+  }
+  .cta-section h2 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .cta-section .lead {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 22px;
+    max-width: 70ch;
+  }
+  .cta-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  .cta-step {
+    border-left: 3px solid var(--cc-blue);
+    padding: 4px 14px;
+  }
+  .cta-step .num { font-size: 11px; color: var(--cc-blue); font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; margin-bottom: 4px; }
+  .cta-step .txt { font-size: 13px; line-height: 1.5; }
+  .cta-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .cta-link {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: all 0.18s ease;
+  }
+  .cta-link:hover { filter: brightness(0.95); transform: translateY(-1px); }
+  .cta-link-primary { background: var(--cc-blue); color: white; }
+  .cta-link-secondary { background: var(--blue-light); color: var(--blue); border: 1px solid var(--blue); }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+    padding: 30px 20px 50px;
+    font-size: 12px;
+    color: var(--gray);
+  }
+  .footer a { color: var(--blue); text-decoration: none; }
+  .footer .sources { margin-bottom: 10px; }
+
+  /* Capabilities grid */
+  .cap-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .cap-card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--teal);
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .cap-card h4 {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .cap-card h4 .tag {
+    font-size: 9px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    background: var(--teal-light);
+    color: var(--teal);
+    padding: 2px 6px;
+    border-radius: 4px;
+  }
+  .cap-card p { font-size: 12px; line-height: 1.5; color: #4b5563; }
+  .tw { overflow-x: auto; }
+  .nota { font-size: 12px; color: var(--gray); margin-top: 14px; }
+
+  .cap-grid.cap-2 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); }
+
+  /* Responsive */
+  @media (max-width: 640px) {
+    .header h1 { font-size: 22px; }
+    .deadline-banner { flex-direction: column; align-items: flex-start; gap: 8px; }
+    .deadline-banner .date { font-size: 18px; }
+    .hierarchy-levels { flex-direction: column; gap: 12px; }
+    .h-arrow { display: none; }
+    .doc-status { flex-direction: column; align-items: flex-start; margin-left: 12px; margin-right: 12px; }
+    .section, .cta-section { padding: 20px 16px; }
+    .tl-table td, .tl-table thead th { padding: 9px 8px; }
+    .tl-table { font-size: 11px; }
+    .cta-steps { grid-template-columns: 1fr; }
+    .tl-table, .tl-table tbody, .tl-table tr, .tl-table td { display: block; }
+    .tl-table thead { display: none; }
+    .tl-table { font-size: 13px; }
+    .tl-table tr { border-bottom: 1px solid var(--border); padding: 12px 0; }
+    .tl-table td { border: 0; padding: 2px 0; }
+    .tl-table td:nth-child(3), .tl-table td:nth-child(4) { display: inline-block; margin-right: 8px; font-size: 12px; color: var(--gray); }
+  }
+</style>
+</head>
+<body>
+<!-- Code Contract chrome (piel comun del pack textil: marca + nav del pack) -->
+<div style="background:#0d3b2e;color:#fff;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:8px 18px;font-size:13px;">
+  <a href="./" style="color:#fff;text-decoration:none;display:flex;align-items:center;gap:8px;"><strong style="letter-spacing:.02em;">Code Contract</strong><span style="opacity:.65;font-size:12px;">&middot; DPP textil</span></a>
+  <nav style="display:flex;gap:6px;flex-wrap:wrap;font-size:12px;align-items:center;">
+    <a href="./" style="color:#fff;text-decoration:none;padding:3px 10px;border-radius:999px;border:1px solid #c66e2c;background:#c66e2c;font-weight:600;">&Iacute;ndice</a>
+    <a href="guia-textil.html" title="Ruta hacia el DPP textil: guia paso a paso" style="color:#cfe3da;text-decoration:none;padding:3px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.18);">Gu&iacute;a</a>
+    <a href="mapping-textil.html" title="Mapping Trackline - DPP textil campo a campo" style="color:#cfe3da;text-decoration:none;padding:3px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.18);">Mapping</a>
+  </nav>
+</div>
+
+<header class="header">
+  <h1>Hoja de ruta DPP Textil</h1>
+  <p class="subtitle">El pasaporte digital de producto (DPP) de las prendas de vestir en la UE: qué se pide ya hoy, qué está aprobado para más adelante y qué es solo propuesta.</p>
+  <span class="reg-badge">ESPR, Reg. (UE) 2024/1781 &middot; Plan de trabajo 2025-2030</span>
+</header>
+
+<div class="doc-status">
+  <span class="icon">&#x26A0;&#xFE0F;</span>
+  <div class="text">
+    <strong>Hoy no es obligatorio</strong>
+    El acto delegado que regulará el pasaporte del textil no está adoptado ni tiene borrador. Lo que aquí se dice de su contenido es propuesta y puede cambiar. Fechas revisadas el 30/12/2026.
+  </div>
+  <span class="stamp">v3.0 &middot; 31/12/2026</span>
+</div>
+
+<div class="container">
+
+  <div class="deadline-banner">
+    <div class="date">Finales de 2029</div>
+    <div>
+      <div class="label">Estimación nuestra de cuándo sería obligatorio el pasaporte del textil</div>
+      <div class="note">No es una fecha oficial. La Comisión prevé adoptar el acto en el primer trimestre de 2028 (indicativo) y después tienen que pasar al menos 18 meses hasta que se aplique, salvo casos justificados (ESPR, art. 4.4).</div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Qué es ley, qué es norma técnica y qué es propuesta</h2>
+    <p class="lead">No todo lo que se lee sobre el pasaporte del textil tiene el mismo peso. Conviene separarlo.</p>
+    <div class="hierarchy-levels">
+      <div class="h-level h-ley">
+        <h3>Ley</h3>
+        <p>El <strong>ESPR</strong> crea el pasaporte, pero solo lo exige cuando un acto delegado lo pide para un producto. El del textil no está adoptado. Otras normas sí se aplican ya a las prendas.</p>
+      </div>
+      <div class="h-level h-guia">
+        <h3>Norma técnica</h3>
+        <p>Seis <strong>normas EN</strong> citadas en el DOUE dicen cómo se identifica, se guarda y se intercambia un pasaporte. No dicen qué datos lleva el del textil. Faltan por citar la EN 18239 y la EN 18246.</p>
+      </div>
+      <div class="h-level h-solucion">
+        <h3>Propuesta</h3>
+        <p>El <strong>estudio del JRC</strong> (borrador final de 07/12/2026) propone qué datos llevaría. Es la base técnica para la Comisión, no una obligación.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2>Lo que ya se pide hoy</h2>
+    <p class="lead">El pasaporte todavía no obliga, pero parte de los datos que se plantean sale de documentos que ya piden otras normas.</p>
+    <div class="cap-grid">
+      <div class="cap-card">
+        <h4>Composición</h4>
+        <p>Porcentaje de cada fibra en la etiqueta, en castellano si se vende en España. Reg. (UE) 1007/2011.</p>
+      </div>
+      <div class="cap-card">
+        <h4>Producto y fabricante identificados</h4>
+        <p>Modelo, lote o serie, y datos de contacto del fabricante. La documentación técnica se conserva 10 años. Reg. (UE) 2023/988, art. 9.</p>
+      </div>
+      <div class="cap-card">
+        <h4>Sustancias</h4>
+        <p>Aviso si hay sustancias de la lista de candidatas por encima del 0,1 %, y límites para algunas en la ropa. REACH, art. 33 y anexo XVII.</p>
+      </div>
+      <div class="cap-card">
+        <h4>Garantía legal</h4>
+        <p>Tres años en España. RDL 1/2007, art. 120.</p>
+      </div>
+      <div class="cap-card">
+        <h4>Alegaciones ambientales</h4>
+        <p>«Reciclado» o «sostenible» hay que poder demostrarlo: las alegaciones engañosas ya se persiguen. Ley 3/1991 y RDL 1/2007.</p>
+      </div>
+      <div class="cap-card">
+        <h4>Prendas no vendidas</h4>
+        <p>No se pueden destruir, salvo excepciones. ESPR, art. 25, y Ley 7/2022, art. 18.2.</p>
+      </div>
+    </div>
+    <p class="nota">Es un resumen, no la lista completa. Cada caso depende del producto y del papel de la empresa (fabricante, importador o vendedor).</p>
+  </div>
+
+  <div class="section">
+    <h2>Qué datos se plantean para el pasaporte</h2>
+    <p class="lead">Según el borrador final del JRC de 07/12/2026. Es una propuesta: el acto delegado puede cambiarla.</p>
+    <div class="cap-grid cap-2">
+      <div class="cap-card">
+        <h4>42 filas de datos</h4>
+        <p>Identificación, operador, composición, robustez, sustancias, reciclabilidad, contenido reciclado, huella y cuidado, entre otros. Algunas son voluntarias.</p>
+      </div>
+      <div class="cap-card">
+        <h4>Como mínimo, por lote</h4>
+        <p>Dentro, unos datos son del modelo (la composición) y otros del lote (la planta de confección). El identificador por prenda sería voluntario.</p>
+      </div>
+      <div class="cap-card">
+        <h4>Tres niveles de acceso</h4>
+        <p>Público, autoridades e interés legítimo (por ejemplo, recicladores y reparadores). La planta de confección y los certificados de conformidad no serían públicos.</p>
+      </div>
+      <div class="cap-card">
+        <h4>Lo que no incluye</h4>
+        <p>El origen de la fibra, la hilatura, la tejeduría y la tintura no están entre los datos propuestos. Otras normas, como la de trabajo forzoso, sí pueden llevar a pedir esa información.</p>
+      </div>
+    </div>
+    <p class="nota">Ámbito que propone el JRC: prendas de vestir y accesorios textiles con al menos un 80 % de fibras textiles en peso.</p>
+  </div>
+
+  <div class="section">
+    <h2>Calendario</h2>
+    <p class="lead">Fechas principales, revisadas el 30/12/2026. Las del acto delegado son indicativas y pueden cambiar.</p>
+    <div class="tw">
+    <table class="tl-table">
+      <thead>
+        <tr>
+          <th>Fecha</th>
+          <th>Qué pasa</th>
+          <th>Estado</th>
+          <th>Tipo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="tl-date">18/07/2024</td>
+          <td>Entra en vigor el ESPR, Reg. (UE) 2024/1781: el marco del pasaporte. Por sí solo no exige un pasaporte del textil.</td>
+          <td><span class="tl-pill pill-done">En vigor</span></td>
+          <td>Oficial</td>
+        </tr>
+        <tr>
+          <td class="tl-date">16/04/2025</td>
+          <td>Plan de trabajo del ESPR 2025-2030, COM(2025) 187: las prendas de vestir, primera prioridad entre los productos finales. Preveía el acto para 2027; esa fecha está superada.</td>
+          <td><span class="tl-pill pill-done">Publicado</span></td>
+          <td>Oficial</td>
+        </tr>
+        <tr>
+          <td class="tl-date">15/07/2026</td>
+          <td>Seis normas EN del sistema de pasaporte (EN 18216 y EN 18219 a 18223) quedan citadas en el DOUE: Decisión de Ejecución (UE) 2026/1736.</td>
+          <td><span class="tl-pill pill-done">Publicado</span></td>
+          <td>Oficial</td>
+        </tr>
+        <tr>
+          <td class="tl-date">19/07/2026</td>
+          <td>Prohibido destruir ropa y calzado no vendidos, salvo excepciones (ESPR, art. 25). Grandes empresas. En España, la Ley 7/2022 ya lo prohíbe sin distinguir el tamaño.</td>
+          <td><span class="tl-pill pill-done">En vigor</span></td>
+          <td>Oficial</td>
+        </tr>
+        <tr>
+          <td class="tl-date">20/07/2026</td>
+          <td>Registro europeo de pasaportes en marcha: Reg. de Ejecución (UE) 2026/1778. Es común a todos los productos y todavía no tiene modelo de datos para el textil.</td>
+          <td><span class="tl-pill pill-done">Operativo</span></td>
+          <td>Oficial</td>
+        </tr>
+        <tr>
+          <td class="tl-date">27/09/2026</td>
+          <td>Fecha de aplicación de la Directiva (UE) 2024/825 (alegaciones ambientales, durabilidad y garantía). En España está sin transponer.</td>
+          <td><span class="tl-pill pill-active">Pendiente en España</span></td>
+          <td>Oficial</td>
+        </tr>
+        <tr>
+          <td class="tl-date">10/10/2026</td>
+          <td>Límite de PFHxA (un tipo de PFAS) en ropa, accesorios y calzado para el público: Reg. (UE) 2024/2462.</td>
+          <td><span class="tl-pill pill-done">En vigor</span></td>
+          <td>Oficial</td>
+        </tr>
+        <tr>
+          <td class="tl-date">07/12/2026</td>
+          <td>El JRC, centro de investigación de la Comisión, termina los borradores finales de sus estudios sobre el textil y el contenido de su pasaporte.</td>
+          <td><span class="tl-pill pill-future">Propuesta</span></td>
+          <td>Estudio técnico</td>
+        </tr>
+        <tr>
+          <td class="tl-date">15/12/2026</td>
+          <td><strong>La Comisión abre la convocatoria de datos y la consulta pública del acto delegado del textil</strong> (iniciativa 16116). Hasta el 09/03/2027; el plazo podría ampliarse.</td>
+          <td><span class="tl-pill pill-active">En curso</span></td>
+          <td>Oficial</td>
+        </tr>
+        <tr>
+          <td class="tl-date">02/03/2027</td>
+          <td>Se aplica el formato común para informar de los productos no vendidos que se desechan: Reg. de Ejecución (UE) 2026/2. Con año natural, se estrena con los datos de 2028. Grandes empresas.</td>
+          <td><span class="tl-pill pill-future">Aprobado</span></td>
+          <td>Oficial</td>
+        </tr>
+        <tr>
+          <td class="tl-date">17/06/2027</td>
+          <td>Plazo para que cada país incorpore la responsabilidad ampliada del productor (RAP) textil: Directiva (UE) 2025/1892.</td>
+          <td><span class="tl-pill pill-future">Aprobado</span></td>
+          <td>Oficial</td>
+        </tr>
+        <tr>
+          <td class="tl-date">14/12/2027</td>
+          <td>Se aplica el Reglamento (UE) 2024/3015: prohibido vender en la UE productos hechos con trabajo forzoso.</td>
+          <td><span class="tl-pill pill-future">Aprobado</span></td>
+          <td>Oficial</td>
+        </tr>
+        <tr>
+          <td class="tl-date">T1 2028</td>
+          <td><strong>La Comisión prevé adoptar el acto delegado del textil.</strong> Fecha indicativa de la convocatoria de 15/12/2026.</td>
+          <td><span class="tl-pill pill-active">En preparación</span></td>
+          <td>Indicativo</td>
+        </tr>
+        <tr>
+          <td class="tl-date">17/04/2028</td>
+          <td>Sistemas de RAP textil en marcha en toda la UE. Las microempresas entran el 17/04/2029.</td>
+          <td><span class="tl-pill pill-future">Aprobado</span></td>
+          <td>Oficial</td>
+        </tr>
+        <tr>
+          <td class="tl-date">26/07/2029</td>
+          <td>Se aplica la directiva de diligencia debida, CSDDD (modificada por la Dir. (UE) 2026/470). Solo grandes grupos.</td>
+          <td><span class="tl-pill pill-future">Aprobado</span></td>
+          <td>Oficial</td>
+        </tr>
+        <tr>
+          <td class="tl-date">Finales de 2029</td>
+          <td><strong>El pasaporte del textil sería obligatorio.</strong> Es un cálculo nuestro: adopción más 18 meses como mínimo.</td>
+          <td><span class="tl-pill pill-active">En preparación</span></td>
+          <td>Estimación nuestra</td>
+        </tr>
+        <tr>
+          <td class="tl-date">19/07/2030</td>
+          <td>La prohibición europea de destruir lo no vendido, y el deber de informar, llegan a las medianas empresas.</td>
+          <td><span class="tl-pill pill-future">Aprobado</span></td>
+          <td>Oficial</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="nota">La página de la Comisión sobre el pasaporte del textil todavía menciona el cuarto trimestre de 2027. La convocatoria de 15/12/2026 es posterior y dice primer trimestre de 2028.</p>
+  </div>
+
+  <div class="cta-section">
+    <h2>Cómo trabajamos los datos con Trackline</h2>
+    <p class="lead">Trackline es la plataforma de Code Contract. Ayuda a reunir y ordenar los documentos de los que salen los datos de una prenda.</p>
+    <div class="cta-steps">
+      <div class="cta-step">
+        <div class="num">1 &middot; Pedir</div>
+        <div class="txt">Cada documento, a quien lo tiene: proveedor, confeccionista, laboratorio o la propia empresa.</div>
+      </div>
+      <div class="cta-step">
+        <div class="num">2 &middot; Extraer</div>
+        <div class="txt">Los datos que hacen falta de cada documento.</div>
+      </div>
+      <div class="cta-step">
+        <div class="num">3 &middot; Validar</div>
+        <div class="txt">Una persona revisa los datos y los da por buenos.</div>
+      </div>
+      <div class="cta-step">
+        <div class="num">4 &middot; Dejar constancia</div>
+        <div class="txt">De los datos validados y del documento del que salen.</div>
+      </div>
+    </div>
+    <p class="nota" style="margin:0 0 18px;">Code Contract no hace los ensayos, no verifica la huella ni certifica el contenido reciclado: eso es del laboratorio, del verificador y del organismo de certificación. Tampoco da asesoramiento jurídico.</p>
+    <div class="cta-links">
+      <a href="guia-textil.html" class="cta-link cta-link-primary">Guía: ruta hacia el DPP textil</a>
+      <a href="mapping-textil.html" class="cta-link cta-link-primary">Catálogo de datos y documentos (264 campos)</a>
+      <a href="https://web.codecontractplattform.com/" class="cta-link cta-link-secondary" target="_blank" rel="noopener">Entrar en Trackline</a>
+      <a href="mailto:eduardo@codecontract.io?subject=DPP%20Textil%20-%20consulta" class="cta-link cta-link-secondary">Hacer una consulta</a>
+    </div>
+    <p class="nota">El catálogo reúne datos y documentos de varias normas y de la práctica del sector. No es la lista de lo que pedirá el pasaporte.</p>
+  </div>
+
+</div>
+
+<div class="footer">
+  <div class="sources">
+    <strong>Fuentes:</strong>
+    <a href="https://eur-lex.europa.eu/eli/reg/2024/1781/oj" target="_blank" rel="noopener">ESPR, Reg. (UE) 2024/1781</a> &middot;
+    <a href="https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/16116-Ecodesign-requirements-for-sustainable-and-circular-apparel-textiles_en" target="_blank" rel="noopener">Iniciativa 16116 (convocatoria y consulta)</a> &middot;
+    <a href="https://susproc.jrc.ec.europa.eu/product-bureau/product-groups/467/documents" target="_blank" rel="noopener">JRC, documentos del textil</a> &middot;
+    <a href="https://green-forum.ec.europa.eu/news/2025-2030-working-plan-2025-07-11_en" target="_blank" rel="noopener">Plan de trabajo 2025-2030</a> &middot;
+    <a href="https://eur-lex.europa.eu/eli/dec_impl/2026/1736/oj" target="_blank" rel="noopener">Normas EN, Dec. (UE) 2026/1736</a> &middot;
+    <a href="https://eur-lex.europa.eu/eli/reg_impl/2026/1778/oj" target="_blank" rel="noopener">Registro, Reg. (UE) 2026/1778</a> &middot;
+    <a href="https://eur-lex.europa.eu/eli/reg/2011/1007/oj" target="_blank" rel="noopener">Etiquetado, Reg. (UE) 1007/2011</a> &middot;
+    <a href="https://eur-lex.europa.eu/eli/reg/2023/988/oj" target="_blank" rel="noopener">Seguridad, Reg. (UE) 2023/988</a> &middot;
+    <a href="https://eur-lex.europa.eu/eli/dir/2025/1892/oj" target="_blank" rel="noopener">RAP textil, Dir. (UE) 2025/1892</a> &middot;
+    <a href="https://eur-lex.europa.eu/eli/reg/2024/3015/oj" target="_blank" rel="noopener">Trabajo forzoso, Reg. (UE) 2024/3015</a> &middot;
+    <a href="https://eur-lex.europa.eu/eli/dir/2026/470/oj" target="_blank" rel="noopener">CSDDD, Dir. (UE) 2026/470</a>
+  </div>
+  Elaborado por Code Contract S.L. &middot; v3.0 &middot; 31/12/2026<br>
+  <em>Esta página es informativa y no constituye asesoramiento jurídico. Antes de tomar una decisión, conviene consultar el texto oficial.</em>
+</div>
+
+</body>
+</html>
