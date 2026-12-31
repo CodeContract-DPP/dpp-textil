@@ -14,7 +14,7 @@ El pasaporte del textil no es obligatorio hoy. El acto delegado del ESPR (Reg. (
 |---|---|
 | `index.html` | Portada: qué se pide hoy, qué está aprobado, qué es propuesta y calendario |
 | `guia-textil.html` | Guía para fabricantes y marcas |
-| `mapping-textil.html` | Catálogo de 264 datos con su documento de origen. No es la lista de lo que pedirá el pasaporte |
+| `mapping-textil.html` | Los 42 datos que propone el JRC, con su nivel, su acceso y el documento del que suelen salir. Es una propuesta, no la ley |
 | `demo-lote/`, `demo-item/` | Aviso de demostración retirada |
 
 Sitio estático (HTML y CSS), sin compilación.
